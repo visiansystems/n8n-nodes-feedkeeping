@@ -1,0 +1,64 @@
+{
+	"name": "n8n-nodes-feedkeeping",
+	"version": "0.1.0",
+	"description": "n8n community node for Feedkeeping: publish and schedule video, images and text to TikTok, Instagram, YouTube, LinkedIn, X and more with one node.",
+	"license": "MIT",
+	"homepage": "https://feedkeeping.com/integrations/n8n",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"feedkeeping",
+		"social media",
+		"tiktok",
+		"instagram",
+		"youtube",
+		"linkedin",
+		"scheduler"
+	],
+	"author": {
+		"name": "Visian Systems Ltd",
+		"email": "support@feedkeeping.com",
+		"url": "https://feedkeeping.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/visiansystems/n8n-nodes-feedkeeping.git"
+	},
+	"bugs": {
+		"url": "https://github.com/visiansystems/n8n-nodes-feedkeeping/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/**/*.map"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/FeedkeepingApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Feedkeeping/Feedkeeping.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

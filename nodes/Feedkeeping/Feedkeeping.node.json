@@ -1,0 +1,34 @@
+{
+	"node": "n8n-nodes-feedkeeping.feedkeeping",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Communication"],
+	"alias": [
+		"social media",
+		"publish",
+		"schedule",
+		"TikTok",
+		"Instagram",
+		"YouTube",
+		"LinkedIn",
+		"Facebook",
+		"X",
+		"Twitter",
+		"Threads",
+		"Pinterest",
+		"Reddit",
+		"Bluesky"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/visiansystems/n8n-nodes-feedkeeping#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://feedkeeping.com/docs"
+			}
+		]
+	}
+}
